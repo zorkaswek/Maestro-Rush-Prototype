@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc673ebf17b77034a9f69f52af4480b7, type: 3}
+  m_Name: TuningSection 2 SO
+  m_EditorClassIdentifier: Assembly-CSharp::TuningSectionSO
+  tooltipSO: {fileID: 11400000, guid: 4ff2c30d1fcaffc4dabacf8607840355, type: 2}
+  puzzleSO: {fileID: 11400000, guid: e6ee821dd4c35fe41bd995338984bc12, type: 2}
+  bossIndexUnlocked: 1
+  puzzleCompletedCorrectly: 1

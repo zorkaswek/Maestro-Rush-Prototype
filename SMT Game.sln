@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{4456e645-70a6-d67e-6b24-9f387fdd3ea2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FMODUnity", "FMODUnity.csproj", "{43b613be-2367-93f3-7f21-349e0eb439de}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{84ceb917-00a3-400f-42e5-56a74c9ad9a9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FMODUnityEditor", "FMODUnityEditor.csproj", "{f8abb79a-34e8-623f-d8f3-f677cdeaa70b}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FMODUnityResonanceEditor", "FMODUnityResonanceEditor.csproj", "{de5a9066-f8fd-7441-b383-32a943cf8c85}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FMODUnityHaptics", "FMODUnityHaptics.csproj", "{65e167c5-6936-c373-7122-2c43f6617ef5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FMODUnityResonance", "FMODUnityResonance.csproj", "{3e4ab2c2-7829-49a4-9754-1983f23c72b2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4456e645-70a6-d67e-6b24-9f387fdd3ea2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4456e645-70a6-d67e-6b24-9f387fdd3ea2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43b613be-2367-93f3-7f21-349e0eb439de}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43b613be-2367-93f3-7f21-349e0eb439de}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84ceb917-00a3-400f-42e5-56a74c9ad9a9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84ceb917-00a3-400f-42e5-56a74c9ad9a9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{f8abb79a-34e8-623f-d8f3-f677cdeaa70b}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{f8abb79a-34e8-623f-d8f3-f677cdeaa70b}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{de5a9066-f8fd-7441-b383-32a943cf8c85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{de5a9066-f8fd-7441-b383-32a943cf8c85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65e167c5-6936-c373-7122-2c43f6617ef5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65e167c5-6936-c373-7122-2c43f6617ef5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3e4ab2c2-7829-49a4-9754-1983f23c72b2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3e4ab2c2-7829-49a4-9754-1983f23c72b2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

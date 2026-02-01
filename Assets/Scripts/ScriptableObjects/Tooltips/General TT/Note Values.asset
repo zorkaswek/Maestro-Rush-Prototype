@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb1940a89a60f3a45a361fac7f68861a, type: 3}
+  m_Name: Note Values
+  m_EditorClassIdentifier: Assembly-CSharp::TooltipDataSO
+  prompt: Press 'E' to Interact
+  pages:
+  - title: Note values
+    text: Note values in music determine a note's <b>duration</b>.
+    sprite: {fileID: 0}
+  - title: Types of note values
+    text: In total there are <b>five</b> main note values. Assuming a time signature
+      of 4/4, we can say the following.
+    sprite: {fileID: 21300000, guid: 3d1c5d01fde92484a8824075a9473f2c, type: 3}
+  - title: Types of note values
+    text: Each note has <b>twice</b> the duration of the next one.
+    sprite: {fileID: 21300000, guid: 3e5d3fd7e18e17e40a49c3f272eecc77, type: 3}
+  - title: Whole note
+    text: The <b>whole note</b> lasts <b>four</b> beats (the entire measure).
+    sprite: {fileID: 21300000, guid: 6e33428d175cdd54781fe41f5a522e05, type: 3}
+  - title: Half note
+    text: The <b>half note</b> lasts <b>two</b> beats.
+    sprite: {fileID: 21300000, guid: 6e33428d175cdd54781fe41f5a522e05, type: 3}
+  - title: Quarter note
+    text: The <b>quarter note</b> lasts <b>one</b> beat.
+    sprite: {fileID: 21300000, guid: 6e33428d175cdd54781fe41f5a522e05, type: 3}
+  - title: Eighth note
+    text: The <b>eighth note</b> lasts <b>half</b> a beat.
+    sprite: {fileID: 21300000, guid: 6e33428d175cdd54781fe41f5a522e05, type: 3}
+  - title: Types of note values
+    text: The <b>sixteenth note</b> lasts a <b> quarter</b> of a beat.
+    sprite: {fileID: 21300000, guid: 6e33428d175cdd54781fe41f5a522e05, type: 3}

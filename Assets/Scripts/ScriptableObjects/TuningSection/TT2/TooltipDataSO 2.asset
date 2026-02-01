@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb1940a89a60f3a45a361fac7f68861a, type: 3}
+  m_Name: TooltipDataSO 2
+  m_EditorClassIdentifier: Assembly-CSharp::TooltipDataSO
+  prompt: Press 'E' to Learn!
+  pages:
+  - title: Welcome back!
+    text: 'Time for intervals!
+
+      An interval is the distance between two notes.
+      This distance can range from 0 (the note itself) to 12 (the note itself but
+      an octave higher). Intervals can technically be larger, but we will focus on
+      only these 13 intervals in this game.
+
+'
+    sprite: {fileID: 0}
+  - title: Intervals
+    text: "These distances are measured in semitones: the distance from C to C# is
+      1, the distance from C# to D is 1, the distance from D to E is 2 (because of
+      D# / E\u266D). Can you think of the distance from F to C? (in that order)"
+    sprite: {fileID: 0}
+  - title: Intervals named
+    text: "There is a bit more to intervals.\r\nEvery interval has been given a name.
+      Going from distance 0 to distance 12 in order:\r\nperfect first / unison (P1),
+      minor second (m2), Major second (M3), minor third, Major third, perfect fourth,
+      augmented fourth, perfect fifth, minor sixth, Major sixth, minor seventh, Major
+      seventh, perfect eighth / octave. \r\n"
+    sprite: {fileID: 21300000, guid: db95c6db069f45149b71f98ccc046d2b, type: 3}
+  - title: Intervals named
+    text: Here you can see them on a notebar!
+    sprite: {fileID: 21300000, guid: 7c514c1d3f84a444b97081a419e796de, type: 3}
+  - title: Intervals named
+    text: "You may notice that all perfect intervals are on \u2018normal notes\u2019
+      (without # or \u266D). This is only because we look at intervals from C. If
+      we take a look at most other notes, this will be mixed. For instance, if we
+      look at the intervals from C#, our perfect fifth would be a G#."
+    sprite: {fileID: 21300000, guid: 7c514c1d3f84a444b97081a419e796de, type: 3}
+  - title: Feeling
+    text: "Also, depending on how they sound, an interval can be labeled as a perfect
+      consonant (they sound nice), an imperfect consonant (they sound okay) and finally
+      dissonant (they sound terrible). \n\r\n"
+    sprite: {fileID: 21300000, guid: 7c514c1d3f84a444b97081a419e796de, type: 3}
+  - title: Feeling
+    text: 'This does not mean perfect consonants are always used and dissonants are
+      never used, but better sounding intervals will logically be used more than
+      worse sounding ones.
+
+
+      
+
+'
+    sprite: {fileID: 21300000, guid: 7c514c1d3f84a444b97081a419e796de, type: 3}
+  - title: In the image
+    text: 'In the image, the red intervals are dissonant, the orange imperfect consonant,
+      and the green perfect consonant.
+
+      
+
+'
+    sprite: {fileID: 21300000, guid: 7c514c1d3f84a444b97081a419e796de, type: 3}
+  - title: Don't worry!
+    text: "If you are overwhelmed by this musical information: don\u2019t worry!\r\nYou
+      will not need to apply all this information during this bossfight, only interval
+      calculation!"
+    sprite: {fileID: 0}
+  - title: Example
+    text: Let's practice! What happens if I apply a Major 3 (M3) interval to a C
+      note (octave 2)?
+    sprite: {fileID: 0}
+  - title: Answer
+    text: We get an E (octave 2)!
+    sprite: {fileID: 21300000, guid: 717fc5a263bff2744a7443e02381e038, type: 3}
+  - title: Second Maestro!
+    text: 'Time for your second maestro!
+
+      This maestro will be a lot trickier
+      than the previous one.'
+    sprite: {fileID: 0}
+  - title: Homing Projectiles?!
+    text: 'The notes he shoots out are no longer simple projectiles, but will aggro
+      towards you and keep following you until they hit you. Sounds pretty unfair,
+      no?
+
+      Luckily, these notes are a certain pitch. All you have to do is
+      shoot these notes with the right pitch to get rid of them. .
+
+'
+    sprite: {fileID: 0}
+  - title: Special with Intervals!
+    text: "The maestro\u2019s special attack is also slightly harder. Next to the
+      pitch, you will now also see a number. This number is the length of the interval.
+      You need to determine the second note of the interval and shoot the object
+      with this pitch. If you don\u2019t, the maestro will once again generate an
+      unstoppable, undodgable, unblockable wave. \r\n"
+    sprite: {fileID: 0}
+  - title: Let's Go
+    text: "Those are a lot of things to keep track of, don't be disencouraged if
+      your first runs don\u2019t go well. Good luck, you can do this!\r\n"
+    sprite: {fileID: 0}
+  - title: Just one more thing!
+    text: There is one more thing to learn before you can go.
+    sprite: {fileID: 0}
+  - title: Common Ground
+    text: 'You and the maestro have used notes at different pitches to attack. These
+      pitches correspond to different frequencies: the higher the pitch, the higher
+      the frequency. We can visualise these frequencies in a spectrogram.'
+    sprite: {fileID: 0}
+  - title: Spectrogram
+    text: 'The presence of the lines visualise the presence of the frequencies, while
+      their loudness is dictated by their colour. While different color schemes can
+      be used, in most cases brighter means a higher amplitude. '
+    sprite: {fileID: 0}
+  - title: Spectrogram
+    text: "The following example is someone saying \u201Cnineteenth century\u201D,
+      where a brighter color once again means a higher amplitude. "
+    sprite: {fileID: 21300000, guid: 1d8ebcaa8f5eb4e4798b5ce67b389788, type: 3}
+  - title: Spectrogram
+    text: "Here is another example with the same color scheme, showing a violin being
+      played. If you\u2019re familiar with harmonics, you can see them occur at whole-number
+      multiples of the fundamental frequency. And if you aren\u2019t familiar with
+      them, don\u2019t worry! It\u2019s not knowledge needed in this game."
+    sprite: {fileID: 21300000, guid: 7b52341f223b57a44866017a4c996918, type: 3}
+  - title: Spectrogram
+    text: 'Now that you know how spectrograms work, please interact with the tuning
+      fork again. This will start the puzzle to unlock the next meastro! '
+    sprite: {fileID: 0}

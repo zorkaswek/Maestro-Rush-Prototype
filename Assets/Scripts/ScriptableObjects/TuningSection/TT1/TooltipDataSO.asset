@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb1940a89a60f3a45a361fac7f68861a, type: 3}
+  m_Name: TooltipDataSO
+  m_EditorClassIdentifier: Assembly-CSharp::TooltipDataSO
+  prompt: Press 'E' to Learn!
+  pages:
+  - title: Welcome
+    text: 'Hi! Welcome to your first tuning time.
+
+      These segments will give
+      you some time to breathe, prepare for the next boss, and teach you some <i>fascinoting</i>
+      music theory!'
+    sprite: {fileID: 0}
+  - title: Starting with...
+    text: 'Let''s start with <b>pitch</b>.
+
+      Pitch is the perceived height of
+      a note. If you hear two people singing, one singing high and one low, you can
+      hear the difference. This perceived difference is because of pitch.'
+    sprite: {fileID: 21300000, guid: 3beeb67718b30024da3a99b5326487a4, type: 3}
+  - title: Pitch and Frequency
+    text: Pitch corresponds to the frequency of a note. Sound is composed of waves,
+      and the number of waves travelling along a point in one second is called the
+      frequency. A higher frequency means a higher pitch and a higher perceived tone.
+    sprite: {fileID: 21300000, guid: 76ea854ce65ee4048b33ede1f11ce96a, type: 3}
+  - title: Letters
+    text: 'On most instruments, we distinguish pitches using notes and octaves. You
+      may have heard of notes before: C, D, E, F, G, A, B, C (again).'
+    sprite: {fileID: 21300000, guid: 1d1922c0addeb404abcdd480adeaa8a8, type: 3}
+  - title: And numbers
+    text: You may also see a number next to a note. This corresponds to the octave.
+      If C3 corresponds to the first C we just listed, C4 corresponds to the second
+      C. An A2 is two octaves below an A4.
+    sprite: {fileID: 21300000, guid: 7a966b55e5b57bd4dbadbf3bcd64d362, type: 3}
+  - title: Black keys
+    text: An octave not only consists of these notes, but also some special notes.
+      These notes are located between two consecutive notes. They are the black keys
+      you may have seen on a piano. There are notes between C & D, D & E, F & G,
+      G & A, and A & B.
+    sprite: {fileID: 21300000, guid: f79345bf43b162c4b9ea38ce752b04b8, type: 3}
+  - title: Sharps and Flats
+    text: "There are two ways to write down these notes: putting a # (sharp) after
+      the note below, or a \u266D (flat) after the note above. So, C# and D\u266D
+      are the same note. They are pronounced C-<i>sharp</i>, and D-<i>flat</i> in
+      this case."
+    sprite: {fileID: 21300000, guid: 167b5a7ea2158c941b98cfe37bf13a07, type: 3}
+  - title: Distance
+    text: The distance between <b>every</b> note is called a semitone or half note
+      (i.e. C to C#). This means the distance between C and C# is the same distance
+      as between E and F.
+    sprite: {fileID: 21300000, guid: 761a683a68371c54cb0e216561c86217, type: 3}
+  - title: Concluding Pitch
+    text: "In this game you will be using a <b>single octave</b> <i>n</i>, consisting
+      of the following 12 pitches: C, C# / D\u266D, D, D# / E\u266D, E, F, F# / G\u266D,
+      G, G# / A\u266D, A, A# / B\u266D, B, C<i>(n+1)</i>"
+    sprite: {fileID: 21300000, guid: 167b5a7ea2158c941b98cfe37bf13a07, type: 3}
+  - title: Continuing with...
+    text: 'The second concept to learn is refined contour. '
+    sprite: {fileID: 0}
+  - title: Refined Contour
+    text: 'The second concept to learn is refined contour. Refined contour is a primitive
+      way to write a pattern of notes. Given a starting note, refined contour gives
+      the following notes using the following pattern: u -> go semitone up, U ->
+      go full note up, d -> go semitone down, D -> go full note down, s -> stay at
+      the same note.'
+    sprite: {fileID: 21300000, guid: ca750481a5a51994aa57b37c42ac5a7a, type: 3}
+  - title: Example
+    text: "This may be a bit confusing, so I\u2019ll give you an example.\r\nIf I
+      start with C, and the pattern goes: uUsUDDssu, our solution will be?\r\n"
+    sprite: {fileID: 0}
+  - title: Example Answer
+    text: C -(go one half note up)-> C# -(go two half notes/ one full note up)->
+      D# -(stay)> D# -> F -> D# -> C# -> C# -> C# -> D.
+    sprite: {fileID: 0}
+  - title: From theory
+    text: "That was all the music theory you needed to know for now.\nIt is time
+      for your first maestro! Let\u2019s give him all you got."
+    sprite: {fileID: 0}
+  - title: To practice
+    text: "The maestro will use multiple attacks to make sure you do not disturb
+      his haunting performance. \nFirst of all, his play will generate notes which
+      will attack you. Try to dodge them with your movement and dash. "
+    sprite: {fileID: 0}
+  - title: Specials
+    text: "The maestro also has a special attack. When you see a large object with
+      a pitch above his head, use the requested pitch to destroy it and interrupt
+      his play. If you don\u2019t, the maestro generates an unstoppable, undodgable,
+      unblockable wave. Keep watch on the area above the maestro!"
+    sprite: {fileID: 0}

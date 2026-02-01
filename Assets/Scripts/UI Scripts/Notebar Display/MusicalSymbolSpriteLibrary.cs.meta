@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 42bf3d31f2219024cbc7101bd36be9f7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - full: {fileID: 21300000, guid: 1886542c9428da847895c0b66f85928b, type: 3}
+  - half: {fileID: 21300000, guid: 037562e155361ea449eb7e185f49921f, type: 3}
+  - quarter: {fileID: 21300000, guid: b5869cabecdd16347b576c3dcc1f1731, type: 3}
+  - eighth: {fileID: 21300000, guid: be31c0fd594659542907cc953b8c1c95, type: 3}
+  - sixteenth: {fileID: 21300000, guid: 0d2e3299de364f54288e9299082ec20e, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
